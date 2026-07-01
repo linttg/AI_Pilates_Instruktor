@@ -271,14 +271,4 @@ Sistem akan:
 ## 👩‍💻 Pengembang
 
 Retno Lintang
-
-Master of Business Administration (MBA)
-Institut Teknologi Bandung
-
-Background:
-- Physics
-- Data Science
-- Machine Learning
-- Artificial Intelligence
-
 ---
